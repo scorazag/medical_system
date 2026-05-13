@@ -1,0 +1,14 @@
+# Base
+Django>=4.2
+python-dotenv>=1.0.0
+
+# Database
+psycopg2-binary>=2.9.6
+
+# API (DRF)
+djangorestframework>=3.14.0
+django-filter>=24.2
+
+# Productividad (El "Rails Toolkit")
+django-extensions>=3.2.3
+werkzeug>=3.0.0
